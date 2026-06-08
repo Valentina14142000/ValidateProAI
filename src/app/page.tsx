@@ -17,8 +17,8 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function LandingPage() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-dashboard');
-  const heroSrc = heroImage?.imageUrl || "https://picsum.photos/seed/validatepro-default/1200/800";
-  const heroHint = heroImage?.imageHint || "business strategy";
+  const heroSrc = heroImage?.imageUrl || "https://picsum.photos/seed/visionary-businessman/1200/800";
+  const heroHint = heroImage?.imageHint || "visionary businessman";
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -54,7 +54,7 @@ export default function LandingPage() {
           <div className="container relative mx-auto px-4 text-center">
             <Badge variant="secondary" className="mb-4 py-1 px-4 text-sm font-medium">
               <Zap className="w-4 h-4 mr-2 text-accent fill-accent" />
-              The Intelligence Layer for Startups
+              Revolutionizing Startup Validation
             </Badge>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-headline font-extrabold text-foreground mb-6 leading-tight">
               Validate Your Startup Idea <br />
@@ -77,11 +77,11 @@ export default function LandingPage() {
             </div>
 
             {/* Mock Dashboard Preview */}
-            <div className="mt-16 relative mx-auto max-w-5xl rounded-2xl border bg-card p-1.5 shadow-[0_0_50px_-12px_rgba(0,0,0,0.15)] shadow-primary/20 overflow-hidden animate-in fade-in slide-in-from-bottom-10 duration-1000">
+            <div className="mt-16 relative mx-auto max-w-5xl rounded-2xl border bg-card p-2 shadow-2xl overflow-hidden animate-in fade-in slide-in-from-bottom-10 duration-1000">
               <div className="bg-muted/50 rounded-xl overflow-hidden aspect-[16/10] relative">
                 <Image 
                   src={heroSrc}
-                  alt="ValidatePro AI Strategy Dashboard"
+                  alt="ValidatePro AI Visionary Strategy"
                   fill
                   priority
                   className="object-cover"
