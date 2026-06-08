@@ -2,14 +2,14 @@
   "placeholderImages": [
     {
       "id": "hero-dashboard",
-      "description": "A sleek business dashboard showing analytics and reports",
-      "imageUrl": "https://picsum.photos/seed/validatepro1/1200/800",
-      "imageHint": "business dashboard"
+      "description": "A high-end, futuristic data analytics dashboard for startups",
+      "imageUrl": "https://picsum.photos/seed/startup-analytics-pro/1200/800",
+      "imageHint": "modern analytics"
     },
     {
       "id": "feature-ai",
-      "description": "Abstract AI visualization representing intelligence",
-      "imageUrl": "https://picsum.photos/seed/validatepro2/600/400",
+      "description": "A clean, minimalist representation of neural networks and AI",
+      "imageUrl": "https://picsum.photos/seed/ai-tech-vision/600/400",
       "imageHint": "artificial intelligence"
     }
   ]
