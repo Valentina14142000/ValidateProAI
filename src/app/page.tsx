@@ -38,7 +38,7 @@ export default function LandingPage() {
           </div>
           <div className="flex items-center gap-4">
             <Button variant="ghost" asChild>
-              <Link href="/login">Log in</Link>
+              <Link href="/dashboard">Log in</Link>
             </Button>
             <Button asChild className="bg-primary hover:bg-primary/90">
               <Link href="/dashboard/new">Get Started</Link>
@@ -54,7 +54,7 @@ export default function LandingPage() {
           <div className="container relative mx-auto px-4 text-center">
             <Badge variant="secondary" className="mb-4 py-1 px-4 text-sm font-medium">
               <Zap className="w-4 h-4 mr-2 text-accent fill-accent" />
-              Revolutionizing Startup Validation
+              The Intelligence Layer for Startups
             </Badge>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-headline font-extrabold text-foreground mb-6 leading-tight">
               Validate Your Startup Idea <br />
@@ -83,6 +83,7 @@ export default function LandingPage() {
                   src={heroSrc}
                   alt="ValidatePro AI Strategy Dashboard"
                   fill
+                  priority
                   className="object-cover"
                   data-ai-hint={heroHint}
                 />

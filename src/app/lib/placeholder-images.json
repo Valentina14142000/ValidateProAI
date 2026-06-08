@@ -3,9 +3,9 @@
   "placeholderImages": [
     {
       "id": "hero-dashboard",
-      "description": "A high-tech startup command center showing AI-driven market validation charts and growth projections",
-      "imageUrl": "https://picsum.photos/seed/startup-growth-analysis/1200/800",
-      "imageHint": "startup strategy"
+      "description": "A futuristic holographic interface showing business validation metrics, global market maps, and startup growth trends",
+      "imageUrl": "https://picsum.photos/seed/startup-intelligence-ai/1200/800",
+      "imageHint": "business dashboard"
     },
     {
       "id": "feature-ai",

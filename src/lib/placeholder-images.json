@@ -2,15 +2,21 @@
   "placeholderImages": [
     {
       "id": "hero-dashboard",
-      "description": "A high-end, futuristic data analytics dashboard for startups",
-      "imageUrl": "https://picsum.photos/seed/startup-analytics-pro/1200/800",
-      "imageHint": "modern analytics"
+      "description": "A futuristic holographic interface showing business validation metrics, global market maps, and startup growth trends",
+      "imageUrl": "https://picsum.photos/seed/startup-intelligence-ai/1200/800",
+      "imageHint": "business dashboard"
     },
     {
       "id": "feature-ai",
-      "description": "A clean, minimalist representation of neural networks and AI",
-      "imageUrl": "https://picsum.photos/seed/ai-tech-vision/600/400",
+      "description": "Abstract visualization of a neural network processing business data and market trends",
+      "imageUrl": "https://picsum.photos/seed/ai-business-logic/600/400",
       "imageHint": "artificial intelligence"
+    },
+    {
+      "id": "validation-report",
+      "description": "A sleek, professional market validation report featuring SWOT analysis and competitor heatmaps",
+      "imageUrl": "https://picsum.photos/seed/business-report-clean/800/600",
+      "imageHint": "business report"
     }
   ]
 }
