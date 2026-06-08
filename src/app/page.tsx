@@ -77,7 +77,7 @@ export default function LandingPage() {
             {/* Mock Dashboard Preview */}
             <div className="mt-16 relative mx-auto max-w-5xl rounded-2xl border bg-card p-2 shadow-2xl overflow-hidden animate-in fade-in slide-in-from-bottom-10 duration-1000">
               <Image 
-                src={heroImage?.imageUrl || ""}
+                src={heroImage?.imageUrl || "https://picsum.photos/seed/dashboard-placeholder/1200/800"}
                 alt="ValidatePro AI Dashboard"
                 width={1200}
                 height={800}

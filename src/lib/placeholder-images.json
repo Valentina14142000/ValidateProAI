@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-dashboard",
+      "description": "A sleek business dashboard showing analytics and reports",
+      "imageUrl": "https://picsum.photos/seed/validatepro1/1200/800",
+      "imageHint": "business dashboard"
+    },
+    {
+      "id": "feature-ai",
+      "description": "Abstract AI visualization representing intelligence",
+      "imageUrl": "https://picsum.photos/seed/validatepro2/600/400",
+      "imageHint": "artificial intelligence"
+    }
+  ]
 }
