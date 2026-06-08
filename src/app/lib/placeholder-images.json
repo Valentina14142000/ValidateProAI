@@ -3,21 +3,21 @@
   "placeholderImages": [
     {
       "id": "hero-dashboard",
-      "description": "A sophisticated AI-driven business validation dashboard showing SWOT analysis, market trends, and competitor positioning charts",
-      "imageUrl": "https://picsum.photos/seed/validate-pro-hero/1200/800",
-      "imageHint": "business strategy"
+      "description": "A high-tech startup command center showing AI-driven market validation charts and growth projections",
+      "imageUrl": "https://picsum.photos/seed/startup-growth-analysis/1200/800",
+      "imageHint": "startup strategy"
     },
     {
       "id": "feature-ai",
-      "description": "Interactive AI visualization representing market sentiment and competitor gap analysis",
-      "imageUrl": "https://picsum.photos/seed/market-analysis-pro/600/400",
-      "imageHint": "market analysis"
+      "description": "Abstract visualization of a neural network processing business data and market trends",
+      "imageUrl": "https://picsum.photos/seed/ai-business-logic/600/400",
+      "imageHint": "artificial intelligence"
     },
     {
       "id": "validation-report",
-      "description": "A professional-grade market validation report with clean typography and data visualizations",
-      "imageUrl": "https://picsum.photos/seed/report-visualization/800/600",
-      "imageHint": "data report"
+      "description": "A sleek, professional market validation report featuring SWOT analysis and competitor heatmaps",
+      "imageUrl": "https://picsum.photos/seed/business-report-clean/800/600",
+      "imageHint": "business report"
     }
   ]
 }
