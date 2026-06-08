@@ -24,33 +24,6 @@ ValidatePro AI is a comprehensive business validation platform designed for entr
 - **Icons:** [Lucide React](https://lucide.dev/)
 - **Database/Auth:** [Firebase](https://firebase.google.com/)
 
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js 18+ 
-- A Firebase project for authentication and database services.
-
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/Valentina14142000/ValidateProAI.git
-   cd ValidateProAI
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Set up environment variables:**
-   Create a `.env` file and add your Firebase and Gemini API keys.
-
-4. **Run the development server:**
-   ```bash
-   npm run dev
-   ```
 
 ## 📄 License
 
@@ -58,4 +31,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Built with ❤️ by [Valentina](https://github.com/Valentina14142000)
+Built with ❤️ by Valentina Kiyungi
