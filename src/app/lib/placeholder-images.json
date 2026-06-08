@@ -3,15 +3,21 @@
   "placeholderImages": [
     {
       "id": "hero-dashboard",
-      "description": "A high-end, futuristic data analytics dashboard for startups",
-      "imageUrl": "https://picsum.photos/seed/startup-analytics-pro/1200/800",
-      "imageHint": "modern analytics"
+      "description": "A sophisticated AI-driven business validation dashboard showing SWOT analysis, market trends, and competitor positioning charts",
+      "imageUrl": "https://picsum.photos/seed/validate-pro-hero/1200/800",
+      "imageHint": "business strategy"
     },
     {
       "id": "feature-ai",
-      "description": "A clean, minimalist representation of neural networks and AI",
-      "imageUrl": "https://picsum.photos/seed/ai-tech-vision/600/400",
-      "imageHint": "artificial intelligence"
+      "description": "Interactive AI visualization representing market sentiment and competitor gap analysis",
+      "imageUrl": "https://picsum.photos/seed/market-analysis-pro/600/400",
+      "imageHint": "market analysis"
+    },
+    {
+      "id": "validation-report",
+      "description": "A professional-grade market validation report with clean typography and data visualizations",
+      "imageUrl": "https://picsum.photos/seed/report-visualization/800/600",
+      "imageHint": "data report"
     }
   ]
 }

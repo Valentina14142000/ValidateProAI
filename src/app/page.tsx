@@ -17,9 +17,8 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function LandingPage() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-dashboard');
-  // Use a reliable fallback to prevent empty string src errors
   const heroSrc = heroImage?.imageUrl || "https://picsum.photos/seed/validatepro-default/1200/800";
-  const heroHint = heroImage?.imageHint || "business dashboard";
+  const heroHint = heroImage?.imageHint || "business strategy";
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -78,15 +77,16 @@ export default function LandingPage() {
             </div>
 
             {/* Mock Dashboard Preview */}
-            <div className="mt-16 relative mx-auto max-w-5xl rounded-2xl border bg-card p-1.5 shadow-[0_0_50px_-12px_rgba(0,0,0,0.12)] shadow-primary/10 overflow-hidden animate-in fade-in slide-in-from-bottom-10 duration-1000">
-              <Image 
-                src={heroSrc}
-                alt="ValidatePro AI Dashboard"
-                width={1200}
-                height={800}
-                className="rounded-xl border shadow-inner"
-                data-ai-hint={heroHint}
-              />
+            <div className="mt-16 relative mx-auto max-w-5xl rounded-2xl border bg-card p-1.5 shadow-[0_0_50px_-12px_rgba(0,0,0,0.15)] shadow-primary/20 overflow-hidden animate-in fade-in slide-in-from-bottom-10 duration-1000">
+              <div className="bg-muted/50 rounded-xl overflow-hidden aspect-[16/10] relative">
+                <Image 
+                  src={heroSrc}
+                  alt="ValidatePro AI Strategy Dashboard"
+                  fill
+                  className="object-cover"
+                  data-ai-hint={heroHint}
+                />
+              </div>
             </div>
           </div>
         </section>
