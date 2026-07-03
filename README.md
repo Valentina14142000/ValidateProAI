@@ -1,4 +1,4 @@
-# ValidatePro AI 🚀
+# ValidatePro AI 
 
 **Expert Startup Idea Validation Powered by AI.**
 
@@ -7,7 +7,7 @@
 
 ValidatePro AI is a comprehensive business validation platform designed for entrepreneurs and founders. It transforms a simple business idea and target market description into a professional-grade market validation report in seconds, not weeks.
 
-## ✨ Features
+##  Features
 
 - **Competitor Deep-Dive:** AI-driven analysis of the market landscape, identifying key competitors, their USPs, and pricing strategies.
 - **AI SWOT Reports:** Detailed breakdown of internal Strengths and Weaknesses, alongside external Opportunities and Threats.
@@ -15,7 +15,7 @@ ValidatePro AI is a comprehensive business validation platform designed for entr
 - **Revenue Model Suggestions:** Intelligent recommendations for pricing and monetization models tailored to your specific niche.
 - **Professional Dashboard:** A sleek, intuitive interface to manage and review all your validated ideas.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Framework:** [Next.js 15](https://nextjs.org/) (App Router)
 - **Styling:** [Tailwind CSS](https://tailwindcss.com/)
@@ -31,4 +31,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Built with ❤️ by Valentina Kiyungi
+### Built  by Valentina Kiyungi
