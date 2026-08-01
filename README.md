@@ -29,6 +29,4 @@ ValidatePro AI is a comprehensive business validation platform designed for entr
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
----
 
-### Built  by Valentina Kiyungi
